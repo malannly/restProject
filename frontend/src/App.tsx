@@ -1,11 +1,12 @@
-
+import Header from "./header";
 
 function App() {
 
   return (
-<>
-test
-</>
+    <div>
+      <Header />
+      test
+    </div>
     
   )
 }
